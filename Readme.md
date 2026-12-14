@@ -12,3 +12,18 @@ Project ini dibuat sebagai latihan alur kerja Git & GitHub level production.
 ## Status
 
 🚧 Dalam pengembangan, lihat tab **Issues** untuk daftar pekerjaan.
+
+## Menjalankan Project
+
+Prasyarat: Node.js versi LTS terbaru.
+
+```bash
+npm install
+npm run dev
+```
+
+Build untuk production:
+
+```bash
+npm run build
+```
