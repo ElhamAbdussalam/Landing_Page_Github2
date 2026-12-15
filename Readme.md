@@ -27,3 +27,5 @@ Build untuk production:
 ```bash
 npm run build
 ```
+
+![CI](https://github.com/ElhamAbdussalam/Landing_Page_Github2/actions/workflows/ci.yml/badge.svg)
